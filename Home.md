@@ -1,4 +1,4 @@
-Journal Week #1
+Journal Week #1 9/3/22
 
 
 1. What have you learned from watching recent development in game & simulation development ?
