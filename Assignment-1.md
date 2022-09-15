@@ -1,3 +1,5 @@
+Name: Joseph Liu
+
 Premise(lore):
 The age of men has plunged into darkness yet again. Monsters and creature have run rampant across the lands and the source seems to have originated from a suspicious menacing dark tower. The tower stands tall casting it's shadow of darkness across the various lands of the world. A brave hero(YOU) will embark on their journey to discover the source of the this darkness.  
 
