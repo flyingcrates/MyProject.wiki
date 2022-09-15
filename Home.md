@@ -1,4 +1,4 @@
-Journal Week #1 9/3/22
+Journal Week #2 9/3/22
 
 
 1. What have you learned from watching recent development in game & simulation development ?
@@ -9,3 +9,11 @@ I learned how to add and manipulate 2d rigidbody velocities in order to move the
 
 3. What issues you encountered and how can we addressed them?
 I've ran into a few minor issues where I forgot to the set the objects in the inspector because I'm using public and/or serializing private fields in order to see it in the inspector. This would cause the script to not work properly until the object was set. Also manipulating hit hitboxes proved tedious but no major issues there.
+
+Journal Week #3 9/15/22
+1.
+
+2. What have I learning in Unity
+
+
+
