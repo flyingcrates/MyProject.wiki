@@ -1,4 +1,4 @@
-Journal Week #2 9/3/22
+Journal Week #1 9/3/22
 
 
 1. What have you learned from watching recent development in game & simulation development ?
@@ -10,10 +10,23 @@ I learned how to add and manipulate 2d rigidbody velocities in order to move the
 3. What issues you encountered and how can we addressed them?
 I've ran into a few minor issues where I forgot to the set the objects in the inspector because I'm using public and/or serializing private fields in order to see it in the inspector. This would cause the script to not work properly until the object was set. Also manipulating hit hitboxes proved tedious but no major issues there.
 
-Journal Week #3 9/15/22
-1.
+Journal Week #2 9/15/22
+1. I learned about Unreal 5 engine's lumen. It's a lighting system that is able to render your scene in realtime and it very powerful for both game development and cinematic renders. This pushes the industry forward allowing for creator to quickly pump out works of art without the lengthy process of rendering it every time you want to see what it will look like.
 
-2. What have I learning in Unity
+2. I've been learning about how to use unity events and how they can make your unity projects more organized. I went through a few tutorials on youtube. I came to the conclusion it takes more time to setup initially but once setup is complete it can be applied to any object. This is very powerful if you intend on using the same or a similar event on many objects.
+
+3. I didn't encounter any major issues this week.
+
+Journal Week #3
+1. I've been messing with and reading about Stress Level Zero's Bonelab game that was released. You are able to mod in your own character or any 3D model. In essence you can play as anyone you want. I'm currently looking into seeing how to mod the game because they have allowed anybody to use their sdk which is in Unity.
+2. I learned about 2D tilemaps in unity using youtube and the unity api. I was able to figure out how to put a collider on a tilemap to use as the foreground of a 2D platformer level. This is useful to the creation of our game because it allows us to quickly build out new levels and change and adjust old ones just as quickly. These tilemaps can also be used as the background scenery for the level.
+
+3. I ran into a few issues with the tile maps. I'm not sure how to effectively slice sprite sheets in order to use them as tiles. Depending on the sprite sheets it's easier or harder to get the sprites into tiles cleanly. Also I learned the hard way that you need to apply your tilemap collider before you start painting the tiles because it will not apply to tiles which have previously been placed.
+
+Journal Week #4
+1.
+2.
+3.
 
 
 
