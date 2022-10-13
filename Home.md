@@ -3,6 +3,8 @@ Journal Week #1 9/3/22
 1. What have you learned from watching recent development in game & simulation development ?
 I recently began learning about some of the upcoming being featured by meta. One game caught my eye because of their previous revolutionary title I'd researched previously. Stress level(VR game company) previous developed 'Boneworks' which was the first game of it's time to truly give the player the complete vr physics based experience. Using inverse kinematics and unity they were able to create a fully functional physics based body. In the game you would be able to see you virtual body and it would interact with objects and terrain within the game.
 
+Link: https://www.youtube.com/watch?v=UzximcHLn34&ab_channel=MetaQuest
+
 2. What have you learned on Unity ?
 I learned how to add and manipulate 2d rigidbody velocities in order to move the player side to side and left to right. I also used a tutorial on youtube in order to add a 2d platformer mechanic where the player is able to jump off the wall and gain upward momentum. This mechanic also for the player to scale the wall. I was able to script hitboxes on the bottom left and right of the player to detect whether the player was on the ground or sticking to a wall. In the code I also used gizmos the display the hitboxes on the player(which was a cube) during play mode.  
 
@@ -12,12 +14,15 @@ I've ran into a few minor issues where I forgot to the set the objects in the in
 Journal Week #2 9/15/22
 1. I learned about Unreal 5 engine's lumen. It's a lighting system that is able to render your scene in realtime and it very powerful for both game development and cinematic renders. This pushes the industry forward allowing for creator to quickly pump out works of art without the lengthy process of rendering it every time you want to see what it will look like.
 
+Link: https://docs.unrealengine.com/5.0/en-US/lumen-global-illumination-and-reflections-in-unreal-engine/
+
 2. I've been learning about how to use unity events and how they can make your unity projects more organized. I went through a few tutorials on youtube. I came to the conclusion it takes more time to setup initially but once setup is complete it can be applied to any object. This is very powerful if you intend on using the same or a similar event on many objects.
 
 3. I didn't encounter any major issues this week.
 
 Journal Week #3
 1. I've been messing with and reading about Stress Level Zero's Bonelab game that was released. You are able to mod in your own character or any 3D model. In essence you can play as anyone you want. I'm currently looking into seeing how to mod the game because they have allowed anybody to use their sdk which is in Unity.
+
 Link to modding tutorials for BoneLab SDK: https://www.youtube.com/channel/UChAddbocIBUqRB_SiR2WIxg
 
 2. I learned about 2D tilemaps in unity using youtube and the unity api. I was able to figure out how to put a collider on a tilemap to use as the foreground of a 2D platformer level. This is useful to the creation of our game because it allows us to quickly build out new levels and change and adjust old ones just as quickly. These tilemaps can also be used as the background scenery for the level.
@@ -26,6 +31,7 @@ Link to modding tutorials for BoneLab SDK: https://www.youtube.com/channel/UChAd
 
 Journal Week #4
 1. I've been reading and learning about unity ECS (aka DOTS) which has been around but is relatively new. ECS allows developers accommodate a larger amount of gameObjects. ECS differs from monobehaviour because it uses entities instead of gameObjects. On the learn unity webpage is says "using data-oriented design (DoD), as opposed to the object-oriented approach of Unity without DOTS." 
+
 Link: https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important#5ef9fe55edbc2a002094eff1
 
 2.I learned how to create a moving platform in unity through scripting. I used unity's movetowards command in order to move the platform to a certain area. I created two separate gameObjects to act as start and end positions. In the code I detect whether the platform has reached the end position and once it does I change the platforms destination to the start gameObject. Then once it reaches the start the same thing happens and it begins to move towards the end position. This cycle repeats endlessly. All in all this is how I created my platform.  
