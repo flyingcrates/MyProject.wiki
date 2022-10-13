@@ -1,3 +1,4 @@
+______________________
 Journal Week #1 9/3/22
 1. What have you learned from watching recent development in game & simulation development ?
 I recently began learning about some of the upcoming being featured by meta. One game caught my eye because of their previous revolutionary title I'd researched previously. Stress level(VR game company) previous developed 'Boneworks' which was the first game of it's time to truly give the player the complete vr physics based experience. Using inverse kinematics and unity they were able to create a fully functional physics based body. In the game you would be able to see you virtual body and it would interact with objects and terrain within the game.
@@ -33,6 +34,7 @@ Link: https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important#5ef9
 
 Journal Week #5
 1. Meta human is a tool that allows you to quickly create realistic humans and use them in cinematic stories or games. Using meta humans you can scan anybody and get a 3D model from it. The realism allows developers to bring their movies, games, and much more to an entirely new level. There are so many possibilities when it comes to using this tool and the best part is that it's free and a cloud tool.
+
 Link: https://www.unrealengine.com/en-US/metahuman
 
 2. I learned how to effectively use the onTriggerEnter function in unity. This function allows for you to detect when an object collides with another object. I learned you can detect specifically which object you collided with by using CompareTag in an if statement. By using CompareTag you can set tags in the unity editor on gameObjects and then in the script you tell which tags it should be looking out for.
@@ -41,6 +43,7 @@ Link: https://www.unrealengine.com/en-US/metahuman
 
 Journal Week #6
 1. Mixamo isn't a new tool by any means but I think it's revolutionary for aspiring game developer who don't have dime to spare. It's a free tool that is  based on the web browser making it's accessibility very easy. The tool allows you download free textured and game ready characters. Also you can choose from a vast variety of animations and apply them to your character and immediately see them preforming the animation in your browser. Then you can download them and apply them to you game, animation, movie, or whatever you want. Mixamo also provides a auto-rigging tool for any 3D model. So you can have mixamo rig your model and then apply any animation on the site to your character.
+
 Link to website: https://www.mixamo.com/#/
 
 2.I learned how effectively organize my scripts by creating new classes for each function. I know there's better ways out there but this was simple for me. In order to avoid the long spaghetti code on one script for example having all you features crammed into one player script. Instead I create a new class for each feature. I can still communicate with the other scripts because I set the variables I need to access to public. 
