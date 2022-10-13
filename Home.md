@@ -57,9 +57,13 @@ Link to website: https://www.mixamo.com/#/
 3. Problems I ran into was getting access to other variables from other scripts. I solved this by creating a public class and accessing the script directly by assigning it in the editor manually.
 
 Journal Week #7
-1.
-2. I learned how to use unity raycasting in both 3d and 2d. Basically unity allows you 
-3.
+1. I learned unity has their own 2D rigging system. I messed around with the rigging system a bit but was unable to make reasonable progress but I got more familiar with how it works at least. The rigging system allows for you to setup limbs and create your own animations with the rig. This makes animation much easier and can be used for pretty much any 2d side scroller. Once you have your character setup all you have to do is create animations.
+
+Link: https://learn.unity.com/tutorial/rigging-a-sprite-with-the-2d-animation-package
+
+2. I learned how to use unity raycasting in both 3d and 2d. Basically unity allows you shoot a invisible line from any gameObject pointing in any direction. Using layer masks in unity you're able to tell the raycast which layers it can and cannot hit. For example if I wanted a raycast to go through a wall I would exempt the wall layer and it would allow for the raycast to travel through it without colliding. Raycasts are important because they can bee used for practically anything in your game. For example my 2D enemies can use raycasts to detect whether the play is in front of them or not and whether to attack or retreat from the player.
+
+3. I ran into issues with raycasts detecting specific gameobjects. I solved the issue by creating new layers and telling unity which layers the ray could pass through and which it could not.
 
 Journal Week#8
 1.
