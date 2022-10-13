@@ -26,19 +26,25 @@ Link to modding tutorials for BoneLab SDK: https://www.youtube.com/channel/UChAd
 Journal Week #4
 1. I've been reading and learning about unity ECS (aka DOTS) which has been around but is relatively new. ECS allows developers accommodate a larger amount of gameObjects. ECS differs from monobehaviour because it uses entities instead of gameObjects. On the learn unity webpage is says "using data-oriented design (DoD), as opposed to the object-oriented approach of Unity without DOTS." 
 Link: https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important#5ef9fe55edbc2a002094eff1
+
 2.I learned how to create a moving platform in unity through scripting. I used unity's movetowards command in order to move the platform to a certain area. I created two separate gameObjects to act as start and end positions. In the code I detect whether the platform has reached the end position and once it does I change the platforms destination to the start gameObject. Then once it reaches the start the same thing happens and it begins to move towards the end position. This cycle repeats endlessly. All in all this is how I created my platform.  
+
 3. Besides syntax errors and forgetting to set random things in the unity editor the only major issue I ran into this week was making sure the player animation for wall jumping did not trigger when the ability was not yet unlocked. The way I solved this issue was by locking the the wall jump animation logic behind an if statement that checks if the player has the ability or not.
 
 Journal Week #5
 1. Meta human is a tool that allows you to quickly create realistic humans and use them in cinematic stories or games. Using meta humans you can scan anybody and get a 3D model from it. The realism allows developers to bring their movies, games, and much more to an entirely new level. There are so many possibilities when it comes to using this tool and the best part is that it's free and a cloud tool.
 Link: https://www.unrealengine.com/en-US/metahuman
+
 2. I learned how to effectively use the onTriggerEnter function in unity. This function allows for you to detect when an object collides with another object. I learned you can detect specifically which object you collided with by using CompareTag in an if statement. By using CompareTag you can set tags in the unity editor on gameObjects and then in the script you tell which tags it should be looking out for.
+
 3. Issues I ran into were I didn't assign the tag in the editor to the object I wanted to collider with so it wasn't working until I finally assigned the correct tag to the object. Also you need a rigidbody on at least one of the objects in order to have objects collide.
 
 Journal Week #6
 1. Mixamo isn't a new tool by any means but I think it's revolutionary for aspiring game developer who don't have dime to spare. It's a free tool that is  based on the web browser making it's accessibility very easy. The tool allows you download free textured and game ready characters. Also you can choose from a vast variety of animations and apply them to your character and immediately see them preforming the animation in your browser. Then you can download them and apply them to you game, animation, movie, or whatever you want. Mixamo also provides a auto-rigging tool for any 3D model. So you can have mixamo rig your model and then apply any animation on the site to your character.
 Link to website: https://www.mixamo.com/#/
+
 2.I learned how effectively organize my scripts by creating new classes for each function. I know there's better ways out there but this was simple for me. In order to avoid the long spaghetti code on one script for example having all you features crammed into one player script. Instead I create a new class for each feature. I can still communicate with the other scripts because I set the variables I need to access to public. 
+
 3. Problems I ran into was getting access to other variables from other scripts. I solved this by creating a public class and accessing the script directly by assigning it in the editor manually.
 
 Journal Week #7
