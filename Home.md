@@ -58,7 +58,7 @@ Link to website: https://www.mixamo.com/#/
 
 Journal Week #7
 1.
-2.
+2. I learned how to use unity raycasting in both 3d and 2d. Basically unity allows you 
 3.
 
 Journal Week#8
