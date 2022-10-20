@@ -66,8 +66,11 @@ Link: https://learn.unity.com/tutorial/rigging-a-sprite-with-the-2d-animation-pa
 3. I ran into issues with raycasts detecting specific gameobjects. I solved the issue by creating new layers and telling unity which layers the ray could pass through and which it could not.
 
 Journal Week#8
-1.
+1. The meta quest pro is a new virtual reality headset being developed by meta starting at a cost of $1499.99. The headset will allow for both Augmented and Virtually reality, and is targeted for industry and work environment. However is still can be used for entertainment. 
+
+Link: https://www.oculus.com/blog/meta-quest-pro-price-release-date/
 2.
+
 3.
 
 
